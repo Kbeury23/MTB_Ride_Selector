@@ -14,8 +14,8 @@ FILE_NAME = "LocationList.json"
 def load_locations():
   if os.path.exists(FILE_NAME):
     with open(FILE_NAME, "r") as file:
-      return json.load(file)
-  return ["Blue Marsh", 
+      return sorted(json.load(file), key=str.lower)
+  return sorted(["Blue Marsh", 
           "Birdsboro Preserve - North Side",
           "Birdsboro Preserve - South Side",
           "Ephrata -> Lititz Rail Trail",
@@ -27,9 +27,10 @@ def load_locations():
           "Shillington / RDG Musem / SRT Loop",
           "St. Peter's Village",
           "White Clay Creek"
-          ]
+          ], key=str.lower)
 
 def save_locations(locations):
+    locations.sort(key=str.lower)
     with open(FILE_NAME, "w") as file:
       json.dump(locations, file, indent =4)
 
