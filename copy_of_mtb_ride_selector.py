@@ -15,7 +15,19 @@ def load_locations():
   if os.path.exists(FILE_NAME):
     with open(FILE_NAME, "r") as file:
       return json.load(file)
-  return ["Blue Marsh", "Birdsboro Preserve - North Side", "Birdsboro Preserve - South Side", "Shillington / RDG Museum / SRT Loop", "Schuylkill River Trail", "White Clay Creek", "Raystown Lake", "St. Peter's Village", "Ephrata -> Lititz Rail Trail" "Rider's Choice"]
+  return ["Blue Marsh", 
+          "Birdsboro Preserve - North Side",
+          "Birdsboro Preserve - South Side",
+          "Ephrata -> Lititz Rail Trail",
+          "Exeter River Trail -> Neversink",
+          "Mt. Penn Preserve",
+          "Raystown Lake",
+          "Rider's Choice",
+          "Schuykill River Trail",
+          "Shillington / RDG Musem / SRT Loop",
+          "St. Peter's Village",
+          "White Clay Creek"
+          ]
 
 def save_locations(locations):
     with open(FILE_NAME, "w") as file:
