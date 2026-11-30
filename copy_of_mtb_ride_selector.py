@@ -15,7 +15,7 @@ def load_locations():
   if os.path.exists(FILE_NAME):
     with open(FILE_NAME, "r") as file:
       return json.load(file)
-  return ["Blue Marsh", "Birdsboro Preserve", "Shillington Trail Loop", "Schuylkill River Trail", "Ride a New Path at Any Location"]
+  return ["Blue Marsh", "Birdsboro Preserve - North Side", "Birdsboro Preserve - South Side", "Shillington / RDG Museum / SRT Loop", "Schuylkill River Trail", "White Clay Creek", "Raystown Lake", "St. Peter's Village", "Ephrata -> Lititz Rail Trail" "Rider's Choice"]
 
 def save_locations(locations):
     with open(FILE_NAME, "w") as file:
@@ -44,7 +44,7 @@ def set_background(image_file):
       padding: 2.5rem;
       border-radius: 15px;
       margin-top: 2rem;
-      backdrop-filter: blur(1px);
+      backdrop-filter: blur(0.6px);
   }}
   h1, h2, h3, label, [data-testid="stWidgetLabel"] p, [data-testid="stMarkdownContainer"] p, li {{
       color: black !important;
