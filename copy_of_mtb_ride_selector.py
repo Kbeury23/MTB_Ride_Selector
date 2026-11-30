@@ -36,6 +36,16 @@ def set_background(image_file):
       background-repeat: no-repeat;
       background-attachment: fixed;
   }}
+  [data-testid="stHeader"] {{
+      background: rgba(0, 0, 0, 0);
+  }}
+  [data-testid="stMainBlockContainer"] {{
+      background-color: rgba(255, 255, 255, 0.55);
+      padding: 2.5rem;
+      border-radius: 15px;
+      margin-top: 2rem;
+      backdrop-filter: blur(8px);
+  }}
   </style>
   """
   st.markdown(css, unsafe_allow_html=True)
