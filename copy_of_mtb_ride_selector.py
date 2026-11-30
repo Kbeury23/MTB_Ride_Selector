@@ -52,7 +52,7 @@ def set_background(image_file):
   .stButton button p, [data-testid="stAlert"] p {{
       color: white !important;
   }}
-  [data-testid="stAlert"]{{
+  [data-testid="stAlert"], [data-testid="stAlert"] > div, [role="alert"] {{
   background-color: rgba(0, 0, 0, 0.85) !important;
   border-radius: 10px;
   }}
