@@ -6,6 +6,7 @@
 import json
 import os
 import random
+import base64
 import streamlit as st
 
 FILE_NAME = "LocationList.json"
@@ -21,8 +22,28 @@ def save_locations(locations):
       json.dump(locations, file, indent =4)
 
 
-def main():
+def set_background(image_file):
+  with open(image_file, "rb") as f:
+    data = f.read()
+  encoded = base64.b64encode(data).decode()
+  
+  css = f"""
+  <style>
+  .stApp {{
+      background-image: url("data:image/jpg;base64,{encoded}");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+  }}
+  </style>
+  """
+  st.markdown(css, unsafe_allow_html=True)
+     
 
+
+def main():
+  set_background("Background.jpg")
   st.title("MTB Ride Selector")
 
   if "exited" not in st.session_state:
