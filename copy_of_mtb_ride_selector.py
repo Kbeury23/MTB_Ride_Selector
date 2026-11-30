@@ -15,19 +15,8 @@ def load_locations():
   if os.path.exists(FILE_NAME):
     with open(FILE_NAME, "r") as file:
       return sorted(json.load(file), key=str.lower)
-  return sorted(["Blue Marsh", 
-          "Birdsboro Preserve - North Side",
-          "Birdsboro Preserve - South Side",
-          "Ephrata -> Lititz Rail Trail",
-          "Exeter River Trail -> Neversink",
-          "Mt. Penn Preserve",
-          "Raystown Lake",
-          "Rider's Choice",
-          "Schuykill River Trail",
-          "Shillington / RDG Musem / SRT Loop",
-          "St. Peter's Village",
-          "White Clay Creek"
-          ], key=str.lower)
+  return []
+
 
 def save_locations(locations):
     locations.sort(key=str.lower)
