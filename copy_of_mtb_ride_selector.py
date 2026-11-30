@@ -46,7 +46,7 @@ def set_background(image_file):
       margin-top: 2rem;
       backdrop-filter: blur(1.5px);
   }}
-  h1, h2, h3 {{
+  h1, h2, h3, label, [data-testid="stWidgetLabel"] p, [data-testid="stMarkdownContainer"] p {{
       color: black !important;
   }}
   </style>
