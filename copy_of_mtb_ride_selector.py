@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Copy of MTB Ride Selector
+
 """
 
 import json
@@ -25,14 +26,14 @@ def main():
   st.title("MTB Ride Selector")
 
   if "exited" not in st.session_state:
-     st.session_state.exited = False
+    st.session_state.exited = False
 
   if st.session_state.exited:
-     st.success("Enjoy Your Ride!")
-     if st.button("Return to Menu"):
-        st.session_state.exited = False
-        st.rerun()
-      st.stop()
+    st.success("Enjoy Your Ride!")
+    if st.button("Return to Menu"):
+      st.session_state.exited = False
+      st.rerun()
+    st.stop()
 
   if "locations"not in st.session_state:
     st.session_state.locations = load_locations()
