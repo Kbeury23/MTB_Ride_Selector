@@ -44,7 +44,7 @@ def set_background(image_file):
       padding: 2.5rem;
       border-radius: 15px;
       margin-top: 2rem;
-      backdrop-filter: blur(4px);
+      backdrop-filter: blur(1.5px);
   }}
   h1, h2, h3 {{
       color: black !important;
