@@ -46,6 +46,9 @@ def set_background(image_file):
       margin-top: 2rem;
       backdrop-filter: blur(8px);
   }}
+  h1, h2, h3 {{
+      color: black !important;
+  }}
   </style>
   """
   st.markdown(css, unsafe_allow_html=True)
