@@ -49,8 +49,8 @@ def set_background(image_file):
   h1, h2, h3, label, [data-testid="stWidgetLabel"] p, [data-testid="stMarkdownContainer"] p, li {{
       color: black !important;
   }}
-  .stButton button {{
-      color: white !important!;
+  .stButton button p {{
+      color: white !important;
   }}
   </style>
   """
